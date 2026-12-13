@@ -1,0 +1,6 @@
+{
+  "name": "National Conference 2027",
+  "description": "Official registration website, program schedule, keynote speakers, and digital attendee pass portal for the National Conference.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
